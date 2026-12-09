@@ -1,20 +1,20 @@
 {
-  "name": "pyghidra",
-  "package": "pyghidra",
-  "version": "1.0.0",
-  "title": "مكتبة pyghidra — مكتبة pyghidra للغة APL للغة APL",
-  "description": "مكتبة pyghidra للغة APL. كلمات عربية للغة APL تلف حزمة pyghidra.",
-  "entry": "pyghidra_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyghidra"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyghidra"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyghidra"
+ "name": "pyghidra",
+ "package": "pyghidra",
+ "version": "1.0.0",
+ "title": "مكتبة pyghidra للغة APL",
+ "description": "مكتبة pyghidra للغة APL. كلمات عربية للغة APL تلف حزمة pyghidra.",
+ "entry": "pyghidra_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyghidra"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyghidra"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyghidra"
 }
