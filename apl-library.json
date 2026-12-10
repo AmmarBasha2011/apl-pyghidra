@@ -3,7 +3,7 @@
  "package": "pyghidra",
  "version": "1.0.0",
  "title": "مكتبة pyghidra للغة APL",
- "description": "مكتبة pyghidra للغة APL. كلمات عربية للغة APL تلف حزمة pyghidra.",
+ "description": "تشغيل بايثون داخل Ghidra بأسماء عربية: المشاريع والتحليل والمحوّلات.",
  "entry": "pyghidra_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
